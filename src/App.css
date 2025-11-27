@@ -1,0 +1,148 @@
+body, .app {
+  background: #14113a;
+  font-family: 'Share Tech Mono', 'Consolas', 'Monospace', sans-serif;
+  color: #FF3797;
+  min-height: 100vh;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  padding-bottom: 1px;   
+  margin-bottom: 0px; 
+}
+
+
+
+.logo-img {
+  display: flex;
+  width: 100px;  
+  align-items: center;
+  height: auto;
+   gap: 20px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 60px;
+  margin: 0;
+  padding: 0;
+  font-size: 1.2rem;
+}
+
+nav li {
+  color: #97FD04;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+nav li:hover {
+  color:#FF3797 ;
+}
+
+
+
+
+.banner {
+
+  text-align: center;
+ 
+}
+
+.banner h1 {
+  font-size: 4rem;
+ font-family: 'Share Tech Mono', 'Consolas', 'monospace', sans-serif;
+  margin-bottom: 1px;
+  letter-spacing: 4px;
+}
+
+.banner .pink {
+  color: #FF3797;
+}
+.banner .green {
+  color: #97FD04;
+}
+
+.center-img {
+  display: block;
+  margin: 1px auto 10px auto;
+  width: 400px;
+  height:px;
+}
+
+
+.tagline {
+  font-size: 2.8rem;
+  margin-top: 25px;
+  margin-bottom: 20px;
+  color:#FF3797;
+  text-align: center;
+  font-family: 'Share Tech Mono', 'Consolas', 'monospace', sans-serif;
+  margin-top: 0px; 
+}
+
+.description {
+  font-size: 1.7rem;
+  color: #97FD04;
+  margin: 18px auto 18px auto;
+   max-width: 800px;
+  font-family: 'Share Tech Mono', 'Consolas', 'monospace', sans-serif;
+  text-align: center;
+  white-space: normal;
+  font-weight: 400;
+}
+
+.event-details {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+  margin-top: 12px;
+
+ 
+}
+
+.event-details .date, .event-details .location {
+  background: #FF3797;
+  color: #97FD04;
+  padding: 6px 40px;
+  border-radius: 1px;
+   align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  
+
+} 
+
+.register-btn {
+  display: block;
+ margin: 20px auto 0 auto;
+  padding: 6px 20px;
+  background:#FF3797;
+  color:#97FD04;
+  border: 3px solid #97FD04;  
+  border-radius: 1px ;
+  font-size: 1.15rem;
+  font-weight: bold;
+  cursor: pointer;
+  letter-spacing: 1.3px;
+ 
+}
+
+.register-btn:hover {
+  background: #97FD04;
+  color:#FF3797;
+ 
+}
+
+.agenda img
+{
+  padding: 200px;
+}
+
+.sponsors {
+  display: flex;
+  flex-direction: row;
+}
